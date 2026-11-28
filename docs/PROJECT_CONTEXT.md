@@ -5,11 +5,11 @@
 
 | Metadata | Nilai |
 | --- | --- |
-| Versi dokumen | 0.5 |
+| Versi dokumen | 0.6 |
 | Terakhir diperbarui | 28 November 2026 |
-| Dokumen terkait | `STACK2026_SUBMISSION_SPEC.md` — ketentuan pengumpulan preliminary dan semifinal |
+| Dokumen terkait | `SEMIFINAL_SUBMISSION.md` — ketentuan dan rencana semifinal · `STACK2026_SUBMISSION_SPEC.md` — ketentuan preliminary (belum ada di repo) · `assets/` — swimlane alur (lihat [§6.0](#60-diagram-alur)) · `../AGENTS.md` — aturan untuk agen AI |
 | Pengelola dokumen | _[isi nama anggota]_ |
-| Lokasi versi terbaru | _[isi tautan folder/repo tim]_ |
+| Lokasi versi terbaru | `docs/PROJECT_CONTEXT.md` di repo tim (_[isi tautan repo]_) |
 
 ### Cara membaca dokumen ini
 
@@ -50,7 +50,7 @@ Setiap keputusan dan pertanyaan punya **ID** (misalnya `ST-02`, `Q-JAM-01`) supa
 - **Untuk siapa:** mahasiswa dan pengguna umum yang ingin latihan musik atau jamming.
 - **Di mana:** Bandung sebagai kandidat wilayah awal (belum ditetapkan).
 - **Kompetisi:** STACK 2026, Case 2 — *Stronger Communities and Everyday Services*.
-- **Tahap sekarang:** menyusun abstrak preliminary (300–500 kata, bahasa Inggris, PDF). Prototipe belum wajib.
+- **Tahap sekarang:** semifinal — proposal PDF (maks. 10 halaman, bahasa Inggris) dan satu video tim (maks. 2 menit), tenggat **30 Nov 2026, 23:59 WIB**. Produk jadi belum wajib; prototipe dikembangkan 7–16 Des 2026. Rincian di `SEMIFINAL_SUBMISSION.md`.
 - **Prinsip kerja:** ketiga fitur berdiri sendiri; menghubungkannya bersifat opsional. Cakupan yang diinginkan sampai pembayaran di aplikasi.
 
 ---
@@ -134,6 +134,19 @@ Gunakan istilah berikut secara konsisten di dokumen, desain, dan kode.
 ---
 
 ## 6. Spesifikasi fitur
+
+### 6.0 Diagram alur
+
+Swimlane berikut menggambarkan alur dalam §6 dan §7. Langkah bertanda `*` dan bergaris oranye putus-putus bergantung pada pertanyaan terbuka di §8. Langkah itu tetap 💡 **usulan** dan akan berubah mengikuti keputusannya. Garis abu-abu putus-putus menandai langkah opsional (HB-02).
+
+| Diagram | Berkas | Bagian terkait |
+| --- | --- | --- |
+| Alur umum | [Swimlane Alur Umum SoundScape.png](<assets/Swimlane Alur Umum SoundScape.png>) | §5, §7 |
+| Booking studio | [Swimlane Alur Booking Studio SoundScape.png](<assets/Swimlane Alur Booking Studio SoundScape.png>) | §6.1 |
+| Sesi jamming | [Swimlane Alur Sesi Jamming SoundScape.png](<assets/Swimlane Alur Sesi Jamming SoundScape.png>) | §6.2 |
+| Sewa alat musik | [Swimlane Alur Sewa Alat Musik SoundScape.png](<assets/Swimlane Alur Sewa Alat Musik SoundScape.png>) | §6.3 |
+
+Bisa dipakai untuk proposal semifinal P-3 (*main user journey*) dan P-4 (*system flow*).
 
 ### 6.1 Pencarian dan booking studio
 
@@ -543,3 +556,4 @@ Catat setiap keputusan baru di sini **sebelum** dianggap berlaku.
 | 0.3 | 26 Nov 2026 | §10 abstrak diselaraskan dengan *Abstract Requirements* resmi (A-1–A-10): blok identitas, acknowledgment tidak dihitung, pemetaan bagian ke ketentuan, checklist twibbon. Tautan ke `STACK2026_SUBMISSION_SPEC.md`. |
 | 0.4 | 27 Nov 2026 | Tahap sekarang diperbarui ke semifinal; timeline resmi STACK 2026 dimasukkan ke §11.2. |
 | 0.5 | 28 Nov 2026 | Nama aplikasi ditetapkan: **SoundScape** (`Q-UMUM-04`); placeholder nama aplikasi diganti di seluruh dokumen. |
+| 0.6 | 28 Nov 2026 | §1 tahap sekarang diperbarui ke semifinal; §6.0 rujukan empat swimlane di `assets/`; metadata dokumen terkait dan lokasi versi terbaru. **Tidak ada keputusan baru yang ditambahkan.** |
