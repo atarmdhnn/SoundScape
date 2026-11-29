@@ -1,6 +1,6 @@
 # SoundScape — Usulan jawaban untuk diskusi tim
 
-Diperbarui 29 November 2026.
+Diperbarui 30 November 2026.
 
 **Status dokumen — 💡 Usulan pribadi anggota tim.** Rangkuman ini berasal dari diskusi anggota tim dengan Codex setelah anggota tersebut meminta pembahasan dimulai kembali menggunakan konteks repositori. Tim dapat meninjau jawaban per ID sebelum menetapkannya dalam [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) dan log keputusan bersama.
 
@@ -35,7 +35,7 @@ Nama SoundScape sudah tercatat sebagai keputusan tim pada Q-UMUM-04. Jawaban lai
 
 Alur yang diusulkan adalah pilih ruangan dan waktu → tekan **Bayar** → slot ditahan selama 15 menit → pembayaran berhasil → booking **Terkonfirmasi**. Saat waktu pembayaran habis, pengguna dapat mencari slot lagi.
 
-Detail penanganan pembayaran yang terlambat, percobaan ulang pembayaran, dan perubahan jadwal masih perlu dibahas. Usulan akhir pengusul menggunakan konfirmasi otomatis setelah pembayaran, menggantikan gagasan awal persetujuan pengelola dalam diskusi pribadi.
+Detail penanganan pembayaran yang terlambat dan percobaan ulang pembayaran masih perlu dibahas. Tanggal dan jam booking bersifat tetap setelah pembayaran berhasil. Pengguna yang ingin jadwal lain perlu membatalkan sesuai ketentuan pada bagian 7 lalu membuat booking baru. Usulan akhir pengusul menggunakan konfirmasi otomatis setelah pembayaran, menggantikan gagasan awal persetujuan pengelola dalam diskusi pribadi.
 
 ## 4. Sesi jamming
 
@@ -79,25 +79,81 @@ Lokasi sebatas kota atau area perlu dilengkapi dengan tempat spesifik sebelum se
 
 **Hubungan dengan PY-01.** Acuan tim saat ini mencatat cakupan sampai pembayaran di aplikasi. Usulan pembayaran langsung pada sewa alat dan jamming memerlukan peninjauan tim terhadap cakupan PY-01 dan kesesuaian diagram alur.
 
-## 7. Pertanyaan lanjutan
+## 7. Pembatalan dan perubahan booking studio
 
-Pembahasan berhenti ketika pertanyaan pembatalan booking studio pada Q-BTL-01 diajukan. Kelompok berikut masih memerlukan jawaban pengusul dan pembahasan tim.
+**Q-BTL-01 — Usulan pengusul.** Booking terkonfirmasi setelah pembayaran berhasil. Tanggal dan jam pesanan bersifat tetap. Kesempatan membatalkan dihitung dari waktu pembayaran berhasil.
 
-| ID | Topik |
+| Situasi | Ketentuan |
 | --- | --- |
-| Q-BTL-01 | Pembatalan, perubahan jadwal, ketidakhadiran, penolakan, serta pengembalian dana per layanan. |
-| Q-DEMO-01 | Alur demo utama. Pengusul merasa paling dekat dengan kebutuhan mencari studio dan alat sementara. Pilihan demo utama masih terbuka. |
-| Q-DEMO-02 | Kelengkapan dua alur lain dalam demo. |
-| Q-DEMO-03 | Cakupan hubungan opsional antarlayanan pada versi pertama. Usulan menghubungkan booking studio dan pembuatan sesi perlu dipertimbangkan saat menetapkan batas versi pertama. |
-| Q-IMPL-01 | Platform dan teknologi. |
-| Q-IMPL-02 | Penggunaan AI dalam produk. |
-| Q-IMPL-03 | Pembagian kerja empat anggota. |
-| Q-IMPL-04 | Jadwal pengembangan. |
+| Pengguna membatalkan maksimal dua jam setelah pembayaran berhasil dan masih sebelum hari latihan | Pembatalan diperbolehkan dengan **pengembalian dana penuh**. Kedua syarat harus terpenuhi. |
+| Sudah lewat dua jam setelah pembayaran | Pembatalan oleh pengguna ditutup. |
+| Sudah memasuki hari H | Pembatalan oleh pengguna ditutup, termasuk untuk booking yang dibayar kurang dari dua jam sebelumnya atau dipesan jauh hari. |
+| Studio membatalkan karena ruangan tidak dapat digunakan | Pengguna mendapat **pengembalian dana penuh**, kapan pun pembatalan terjadi, termasuk pada hari H. |
+| Pengguna ingin tanggal atau jam lain | Pengguna perlu membatalkan sesuai ketentuan di atas lalu membuat booking baru. Setelah kesempatan pembatalan berakhir, booking menjadi final. |
+
+Contoh penerapan kebijakan yang dirumuskan Codex untuk memperjelas jawaban pengusul.
+
+- Pembayaran Senin pukul 10.00 untuk latihan Rabu dapat dibatalkan sampai Senin pukul 12.00 dengan pengembalian penuh.
+- Pembayaran Selasa pukul 23.00 untuk latihan Rabu hanya dapat dibatalkan sebelum memasuki hari Rabu.
+- Booking yang dibuat pada hari latihan langsung berada di luar kesempatan pembatalan pengguna.
+- Jika studio membatalkan pada hari latihan karena ruangan tidak dapat digunakan, pengguna memperoleh pengembalian penuh.
+
+Mekanisme dan waktu pemrosesan pengembalian dana masih perlu ditentukan. Kebijakan pembatalan untuk sesi jamming dan sewa alat, ketidakhadiran, serta penolakan permintaan masih perlu dibahas.
+
+## 8. Demo, integrasi, dan implementasi
+
+### Jawaban dan arah dari pengusul
+
+| ID | Jawaban atau arah yang disampaikan | Rincian yang masih terbuka |
+| --- | --- | --- |
+| Q-DEMO-01 | **Booking studio menjadi demo utama.** | Detail batas alur demo perlu dipilih setelah meninjau saran di bawah. |
+| Q-DEMO-02 | Pengusul meminta saran tentang batas demo dan kelengkapan alur lain. | Cakupan final tiap layanan perlu disepakati. |
+| Q-DEMO-03 | Booking studio dapat diintegrasikan dengan sesi jamming. | Saat membuat sesi, pemilik dapat menautkan booking terkonfirmasi miliknya sehingga tempat dan waktu mengikuti booking. |
+| Q-IMPL-01 | Produk berbasis **app**. | Codex memahami arah ini sebagai aplikasi mobile. Target Android/iOS dan pilihan teknologi masih perlu dikonfirmasi. |
+| Q-IMPL-02 | Pengusul menyebut **matchmaking** dan **chatbot sebagai fitur tambahan**, serta meminta saran. | Pemilihan fitur, kebutuhan AI, dan metode implementasinya masih terbuka. |
+| Q-IMPL-03 | Pengusul meminta rekomendasi pembagian kerja yang efektif untuk empat orang. | Pembagian di bawah merupakan saran Codex yang perlu disesuaikan dengan kemampuan dan kesepakatan anggota. |
+| Q-IMPL-04 | Pengusul menunda pembahasan jadwal pengembangan. | Jadwal akan dibahas kemudian. |
+
+### Saran Codex tentang batas demo
+
+Perlihatkan alur booking dari memilih tanggal, jam, dan durasi, menemukan ruangan yang tersedia, meninjau harga, menekan **Bayar**, menjalankan simulasi pembayaran, hingga memperoleh bukti booking **Terkonfirmasi**. Jadwal yang terisi dapat diperlihatkan pada dasbor pengelola. Prototipe dapat memuat contoh penahanan 15 menit yang berakhir sehingga slot tersedia kembali.
+
+| Layanan pendukung | Batas yang disarankan untuk diperlihatkan |
+| --- | --- |
+| Sesi jamming | Dari bukti booking, buka formulir sesi dengan tempat dan jadwal terisi, lalu tampilkan sesi yang diterbitkan. |
+| Sewa alat musik | Katalog, detail alat, dan pengajuan yang menunggu persetujuan pemilik. Jelaskan bahwa pembayaran dilakukan langsung saat serah terima. |
+
+### Saran Codex tentang matchmaking dan chatbot
+
+Rekomendasi sesi dapat mempertimbangkan instrumen, genre, waktu luang, dan area pemain. Hasilnya membantu pemain menemukan sesi, sementara roommaster tetap menilai lamaran. Untuk versi awal, tim dapat mempertimbangkan pencocokan berbasis aturan. Kebutuhan AI perlu dinilai dari manfaat yang ingin dicapai. Chatbot dapat menjadi pengembangan tambahan untuk membantu pencarian melalui percakapan.
+
+### Saran Codex tentang pembagian kerja
+
+| Anggota | Fokus tanggung jawab |
+| --- | --- |
+| 1 | Antarmuka mobile dan alur booking sampai bukti pesanan. |
+| 2 | Data studio, ketersediaan, penahanan 15 menit, simulasi pembayaran, dan dasbor pengelola. |
+| 3 | Sesi jamming, integrasi booking, profil, dan alur pengajuan sewa alat. |
+| 4 | Integrasi aplikasi, pengujian, validasi pengguna, serta koordinasi proposal dan video. |
+
+Setiap anggota menyusun bahan proposal untuk bagian yang dikerjakannya. Anggota 4 menyatukan bahan, sedangkan anggota 1 membantu visual dan rekaman. Penetapan nama, tanggung jawab, dan beban kerja dilakukan bersama tim.
+
+## 9. Pertanyaan lanjutan
+
+| ID atau topik | Bagian yang masih perlu dibahas |
+| --- | --- |
+| Q-BTL-01 | Kebijakan jamming dan sewa alat, ketidakhadiran, penolakan, serta pelaksanaan pengembalian dana. |
+| Q-DEMO-02 | Persetujuan atas batas demo booking dan dua layanan pendukung. |
+| Q-IMPL-01 | Konfirmasi platform mobile, sistem operasi sasaran, dan teknologi. |
+| Q-IMPL-02 | Pilihan matchmaking/chatbot dan kebutuhan AI. |
+| Q-IMPL-03 | Pembagian tugas aktual empat anggota. |
+| Q-IMPL-04 | Jadwal pengembangan yang ditunda pengusul. |
 | Q-VAL-01 | Calon narasumber yang dapat diwawancarai. |
 | Q-VAL-02 | Kendala yang perlu dibuktikan lebih dulu. |
 | Q-VAL-03 | Ukuran keberhasilan. |
+| Rincian sebelumnya | Verifikasi pemilik/penyewa, pelaksana booking dari WhatsApp, penitipan identitas, pencatatan kondisi alat, mode pembayaran studio, dan waktu pembayaran jamming yang ditandai terbuka pada bagian 1–6. |
 
-## 8. Sumber dan bantuan AI
+## 10. Sumber dan bantuan AI
 
 Acuan ID pertanyaan dan status tim adalah [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md), versi 0.6, diperbarui 28 November 2026.
 
